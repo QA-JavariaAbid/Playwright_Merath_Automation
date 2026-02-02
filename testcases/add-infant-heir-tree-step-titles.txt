@@ -1,0 +1,63 @@
+Should display only pregnancy and child count questions in the Heir Tree step of Add Infant flow
+Should require answers for all displayed questions before proceeding
+Should not display original certificate heir data in the Heir Tree step
+Should allow increasing the number of sons and daughters beyond the original application
+Should prevent decreasing the number of sons or daughters from the original application
+Should allow adding multiple new infants with no upper limit
+Should correctly update heir list and calculations when new infants are added
+Should display the correct calculation message after clicking 'احسب عدد الورثة'
+Should show the official disclaimer message at the top of the page after calculation
+Should prompt additional questions if only a pregnant wife or divorcee is listed as heir and a female infant is added
+Should update heir distribution and shares based on new answers for special case (pregnant wife/divorcee only)
+Should handle Add Infant Matrix attachment as-is during this and the next step
+Should not proceed if required fields are left blank
+Should validate that negative or zero values are not accepted for sons or daughters
+Should allow proceeding to the next page only after successful calculation and required updates
+
+
+Test Case Titles and Acceptance Criteria Mapping for Add Infant Heir Tree Step
+
+1. Should display only pregnancy and child count questions in the Heir Tree step of Add Infant flow
+   - Covers: Only the following editable questions are shown: "Is the deceased’s wife pregnant?", "Is there a divorced (major/minor irrevocable) wife who is pregnant at the time of death?", Number of sons, Number of daughters. The rest of the heir data from the original certificate is not displayed in this step.
+
+2. Should require answers for all displayed questions before proceeding
+   - Covers: These fields are required and must be reviewed or updated before proceeding.
+
+3. Should not display original certificate heir data in the Heir Tree step
+   - Covers: The rest of the heir data from the original certificate is not displayed in this step.
+
+4. Should allow increasing the number of sons and daughters beyond the original application
+   - Covers: The number of sons and daughters must be greater than what was previously entered.
+
+5. Should prevent decreasing the number of sons or daughters from the original application
+   - Covers: You cannot decrease the count from the original application.
+
+6. Should allow adding multiple new infants with no upper limit
+   - Covers: Multiple infants can be added to the heir list with no limitation on the number of infants.
+
+7. Should correctly update heir list and calculations when new infants are added
+   - Covers: The main applicant can add new infants to the heir list, specifying the infant's gender (son or daughter questions). When clicking the 'احسب عدد الورثة' button, the number of heirs will be calculated and displayed below, with the option to proceed to the next page.
+
+8. Should display the correct calculation message after clicking 'احسب عدد الورثة'
+   - Covers: When clicking the 'احسب عدد الورثة' button, the number of heirs will be calculated and displayed below.
+
+9. Should show the official disclaimer message at the top of the page after calculation
+   - Covers: Also a msg in the top of the page “نتائج حساب الخدمة هي للاسترشاد ولا يعتد بها رسميا ومرد الفصل في مسائل الخلاف إلى القاضي.”
+
+10. Should prompt additional questions if only a pregnant wife or divorcee is listed as heir and a female infant is added
+    - Covers: If the only heir listed in the main heir certificate is a "Pregnant Wife" or "Divorcee," and the added infant is a female, new questions will appear in the heir tree, prompting further details based on heir eligibility.
+
+11. Should update heir distribution and shares based on new answers for special case (pregnant wife/divorcee only)
+    - Covers: Responses to these new questions will determine any additional calculations for heir shares. The system will add the new infant as an heir and update the heir distribution accordingly, reflecting both the newly added infant and any updated new heir calculations from the original heir listing.
+
+12. Should handle Add Infant Matrix attachment as-is during this and the next step
+    - Covers: Add Infant Matrix attachment must be handled As-Is for this step and the next step.
+
+13. Should not proceed if required fields are left blank
+    - Covers: These fields are required and must be reviewed or updated before proceeding.
+
+14. Should validate that negative or zero values are not accepted for sons or daughters
+    - Covers: The number of sons and daughters must be greater than what was previously entered. (Edge/negative case)
+
+15. Should allow proceeding to the next page only after successful calculation and required updates
+    - Covers: With the option to proceed to the next page after calculation and required updates.

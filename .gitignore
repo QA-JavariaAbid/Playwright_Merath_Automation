@@ -1,0 +1,12 @@
+node_modules/
+/test-results/
+/playwright-report/
+/playwright/.cache/
+/blob-report/
+/tests/
+/tests-examples/
+.github/
+allure-results/
+allure-report/
+Encryption.spec.ts
+.Encryption.spec.ts

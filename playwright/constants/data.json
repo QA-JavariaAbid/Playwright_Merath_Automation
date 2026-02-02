@@ -1,0 +1,73 @@
+{
+    "RequestNumber": {
+        "reqno": "4621497"
+    },
+    "auditorID": {
+        "auditorId": "485c5d5b-e747-0e01-7234-3a1836309323"
+    },
+    "InheritanceDetails": {
+        "inheritanceId": "8c3b5b04-4aa8-4a49-b2c6-b9b1fac98412"
+    },
+    "HeirList": {
+        "heirID": "2564b477-0f32-45d4-82f7-1cc30646b2a6"
+    },
+    "NafithDetails": {
+        "nafithNumBank": "Xuj0SURv8wmYr7o"
+    },
+    "BankMessageDetails": {
+        "msgUID": "106-2-a5e35d31-b90f-4ea1-aa39-3539a604593a"
+    },
+    "NafithDetailsInvestmenet": {
+        "nafithNumInvestment": "cPXWgEfEqYqXgB7"
+    },
+    "InvestmenetMessageDetails": {
+        "msgUIDInvestment": "106-3-703cbeeb-4b82-46aa-a63b-57a92900c1fc"
+    },
+    "estateDivisiin": {
+        "estateDivisionID": "6a5a24f4-b772-46ed-aca4-2136d33eb2d3"
+    },
+    "WarithList": [
+        {
+            "id": "1059608891",
+            "share": 87.5
+        },
+        {
+            "id": "1072016163",
+            "share": 12.5
+        }
+    ],
+    "EstateListIDs": {
+        "estateListId": "580f0d72-d5f4-4d0e-9293-3f40ea5dc09d"
+    },
+    "DeceasedBankAccount": {
+        "accFirst": "000625529220755511",
+        "ibanFirst": "SA0380000625529220755511",
+        "accSecond": "000539789255975830",
+        "ibanSecond": "SA0380000539789255975830"
+    },
+    "DeceasedInvestmentAccount": {
+        "accFirst": "000611679031180011",
+        "accSecond": "000086812791103709"
+    },
+    "HeirBankAccounts": {
+        "accFirst": "000628811520959728",
+        "ibanFirst": "SA0380000628811520959728",
+        "accSecond": "000906943310921251",
+        "ibanSecond": "SA0380000906943310921251"
+    },
+    "BillingsToken": {
+        "token": "bdb3f1f12d934e6384c005fca23b2adc"
+    },
+    "heirs": [
+        {
+            "name": "عبدالرحمن محمد عبدالله الحنيشل",
+            "id": "1059608891",
+            "relation": "ابن"
+        },
+        {
+            "name": "روان عبدالرحمن حمد السحيم",
+            "id": "1072016163",
+            "relation": "زوجة"
+        }
+    ]
+}

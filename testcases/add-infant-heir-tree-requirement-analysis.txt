@@ -1,0 +1,47 @@
+Requirement Analysis
+
+The "Add Infant" flow in the "Heir Tree" step is being updated to:
+- Only show four editable, required questions: 
+  - "Is the deceased’s wife pregnant?"
+  - "Is there a divorced (major/minor irrevocable) wife who is pregnant at the time of death?"
+  - Number of sons
+  - Number of daughters
+- The number of sons/daughters must be greater than the original application (cannot decrease).
+- The rest of the original heir data is hidden in this step.
+- The main applicant can add any number of new infants (sons/daughters).
+- Clicking 'احسب عدد الورثة' calculates and displays the new heir count, with a guidance message and option to proceed.
+- Special logic applies if the only original heir is a pregnant wife or divorcee, especially if the new infant is a daughter (triggers further questions and share calculations).
+- The Add Infant Matrix attachment must be handled as-is for this and the next step.
+
+Key Validations & Edge Cases:
+- Required fields must not be empty.
+- Number of sons/daughters cannot be less than original.
+- Multiple infants can be added (no upper limit).
+- UI must not display other original heirs in this step.
+- Special case: Only pregnant wife/divorcee as original heir, and new infant is a daughter, triggers additional questions and logic.
+- Calculation and guidance message must appear after clicking the calculation button.
+- Add Infant Matrix attachment must be preserved.
+
+---
+
+Test Case Titles
+
+1. Should display only pregnancy and infant count questions in the "Heir Tree" step of Add Infant flow
+2. Should require all four fields before allowing user to proceed
+3. Should prevent decreasing the number of sons or daughters from the original application
+4. Should allow increasing the number of sons and/or daughters beyond the original count
+5. Should allow adding multiple new infants with no upper limit
+6. Should not display other original heirs in the "Heir Tree" step
+7. Should calculate and display updated heir count when 'احسب عدد الورثة' is clicked
+8. Should display the guidance message after calculation as per requirements
+9. Should allow proceeding to the next page only after calculation and required fields are filled
+10. Should handle Add Infant Matrix attachment as-is in this and the next step
+11. Should trigger additional questions if only pregnant wife or divorcee is the original heir and a new daughter is added
+12. Should update heir distribution and shares based on new infants and responses to additional questions
+13. Should validate that system does not accept empty or invalid input for required fields
+14. Should display error if user tries to proceed without increasing the number of sons or daughters
+15. Should update the heir list and distribution correctly when multiple infants of both genders are added
+
+---
+
+This file contains the requirement analysis and test case titles for the Add Infant - Heir Tree step. Please review and provide feedback or approval to proceed with test script generation.
